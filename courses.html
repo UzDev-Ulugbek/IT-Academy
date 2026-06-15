@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses | CodeTime IT Academy</title>
+  <meta name="description" content="Explore 50+ professional IT courses at CodeTime Academy - Web Development, Data Science, Mobile, Cybersecurity, Design and Cloud Computing." />
+  <meta property="og:title" content="Courses | CodeTime IT Academy" />
+  <meta property="og:description" content="Choose from 50+ professional courses and start your tech career today." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&lt;/&gt;</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">&lt;<span class="bracket">CodeTime</span>/&gt;</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">&lt;<span class="bracket">CodeTime</span>/&gt;</a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="courses.html" class="nav-link active">Courses</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-orange nav-cta">Enroll Now</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <h1 class="reveal">Explore Our <span class="text-gradient">Courses</span></h1>
+      <p class="reveal">Choose from 50+ professional courses designed by industry experts</p>
+      <nav class="breadcrumb reveal" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span class="sep">›</span><span>Courses</span>
+      </nav>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="courses-section">
+    <div class="container">
+      <!-- Filter / Search -->
+      <div class="filter-bar reveal">
+        <div class="search-row">
+          <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="courseSearch" placeholder="Search courses..." aria-label="Search courses" />
+          </div>
+          <select class="sort-select" id="sortSelect" aria-label="Sort courses">
+            <option value="popular">Sort by: Popular</option>
+            <option value="rating">Sort by: Rating</option>
+            <option value="price-low">Price: Low to High</option>
+            <option value="price-high">Price: High to Low</option>
+          </select>
+        </div>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="webdev">Web Dev</button>
+          <button class="filter-btn" data-filter="datascience">Data Science</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" data-filter="cybersecurity">Cybersecurity</button>
+          <button class="filter-btn" data-filter="design">Design</button>
+          <button class="filter-btn" data-filter="cloud">Cloud</button>
+        </div>
+      </div>
+
+      <!-- Grid -->
+      <div class="courses-grid" id="coursesGrid">
+
+        <!-- 1. Full Stack Web Dev -->
+        <article class="course-card" data-category="webdev" data-title="Full Stack Web Development" data-price="299" data-rating="4.9" data-students="2400">
+          <div class="course-thumb thumb-blue">💻
+            <span class="course-badge badge-blue">Web Dev</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Full Stack Web Development</h3>
+            <p class="course-desc">HTML, CSS, JS, React, Node, MongoDB.</p>
+            <div class="course-instructor"><span class="instructor-avatar">MC</span> Michael Chen</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.9</strong> <span class="rating-count">(2,400)</span></div>
+            <div class="course-meta">
+              <span>⏱ 6 months</span><span>📊 Beginner+</span><span>👥 2,400</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$299 <span class="old">$499</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Frontend -->
+        <article class="course-card" data-category="webdev" data-title="Frontend Development" data-price="199" data-rating="4.8" data-students="1200">
+          <div class="course-thumb thumb-blue">🎨
+            <span class="course-badge badge-blue">Web Dev</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Frontend Development</h3>
+            <p class="course-desc">HTML, CSS, JavaScript, React, Vue.</p>
+            <div class="course-instructor"><span class="instructor-avatar">SW</span> Sarah Williams</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.8</strong> <span class="rating-count">(1,200)</span></div>
+            <div class="course-meta">
+              <span>⏱ 4 months</span><span>📊 Beginner</span><span>👥 1,200</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$199 <span class="old">$299</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Backend -->
+        <article class="course-card" data-category="webdev" data-title="Backend Development" data-price="249" data-rating="4.7" data-students="890">
+          <div class="course-thumb thumb-blue">⚙️
+            <span class="course-badge badge-blue">Web Dev</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Backend Development</h3>
+            <p class="course-desc">Node.js, Python, PHP, Databases.</p>
+            <div class="course-instructor"><span class="instructor-avatar">AJ</span> Alex Johnson</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.7</strong> <span class="rating-count">(890)</span></div>
+            <div class="course-meta">
+              <span>⏱ 4 months</span><span>📊 Intermediate</span><span>👥 890</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$249 <span class="old">$399</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Data Science & ML -->
+        <article class="course-card" data-category="datascience" data-title="Data Science and Machine Learning" data-price="349" data-rating="4.9" data-students="1800">
+          <div class="course-thumb thumb-purple">🤖
+            <span class="course-badge badge-purple">Data Science</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Data Science &amp; ML</h3>
+            <p class="course-desc">Python, Pandas, ML, TensorFlow.</p>
+            <div class="course-instructor"><span class="instructor-avatar">PS</span> Priya Sharma</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.9</strong> <span class="rating-count">(1,800)</span></div>
+            <div class="course-meta">
+              <span>⏱ 8 months</span><span>📊 Intermediate</span><span>👥 1,800</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$349 <span class="old">$549</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. AI & Deep Learning -->
+        <article class="course-card" data-category="datascience" data-title="AI and Deep Learning" data-price="399" data-rating="4.8" data-students="650">
+          <div class="course-thumb thumb-purple">🧠
+            <span class="course-badge badge-purple">Data Science</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">AI &amp; Deep Learning</h3>
+            <p class="course-desc">Neural Networks, Computer Vision, NLP.</p>
+            <div class="course-instructor"><span class="instructor-avatar">PS</span> Priya Sharma</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.8</strong> <span class="rating-count">(650)</span></div>
+            <div class="course-meta">
+              <span>⏱ 6 months</span><span>📊 Advanced</span><span>👥 650</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$399 <span class="old">$599</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Flutter Mobile -->
+        <article class="course-card" data-category="mobile" data-title="Flutter Mobile Development" data-price="279" data-rating="4.7" data-students="720">
+          <div class="course-thumb thumb-teal">📱
+            <span class="course-badge badge-cyan">Mobile</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Flutter Mobile Dev</h3>
+            <p class="course-desc">Flutter, Dart, iOS &amp; Android.</p>
+            <div class="course-instructor"><span class="instructor-avatar">MC</span> Michael Chen</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.7</strong> <span class="rating-count">(720)</span></div>
+            <div class="course-meta">
+              <span>⏱ 5 months</span><span>📊 Intermediate</span><span>👥 720</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$279 <span class="old">$449</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Ethical Hacking -->
+        <article class="course-card" data-category="cybersecurity" data-title="Ethical Hacking" data-price="249" data-rating="4.7" data-students="950">
+          <div class="course-thumb thumb-green">🛡️
+            <span class="course-badge badge-green">Cybersecurity</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Ethical Hacking</h3>
+            <p class="course-desc">Network Security, Pen Testing.</p>
+            <div class="course-instructor"><span class="instructor-avatar">AR</span> Ahmed Raza</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.7</strong> <span class="rating-count">(950)</span></div>
+            <div class="course-meta">
+              <span>⏱ 4 months</span><span>📊 Intermediate</span><span>👥 950</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$249 <span class="old">$399</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. UI/UX Design -->
+        <article class="course-card" data-category="design" data-title="UI UX Design" data-price="229" data-rating="4.8" data-students="1100">
+          <div class="course-thumb thumb-pink">🎯
+            <span class="course-badge badge-orange">Design</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">UI/UX Design</h3>
+            <p class="course-desc">Figma, Adobe XD, Prototyping.</p>
+            <div class="course-instructor"><span class="instructor-avatar">SW</span> Sarah Williams</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.8</strong> <span class="rating-count">(1,100)</span></div>
+            <div class="course-meta">
+              <span>⏱ 3 months</span><span>📊 Beginner</span><span>👥 1,100</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$229 <span class="old">$349</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9. AWS Cloud -->
+        <article class="course-card" data-category="cloud" data-title="AWS Cloud Computing" data-price="319" data-rating="4.6" data-students="580">
+          <div class="course-thumb thumb-orange">☁️
+            <span class="course-badge badge-orange">Cloud</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">AWS Cloud Computing</h3>
+            <p class="course-desc">AWS, Azure, DevOps, Docker.</p>
+            <div class="course-instructor"><span class="instructor-avatar">AJ</span> Alex Johnson</div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.6</strong> <span class="rating-count">(580)</span></div>
+            <div class="course-meta">
+              <span>⏱ 5 months</span><span>📊 Intermediate</span><span>👥 580</span>
+            </div>
+            <div class="course-footer">
+              <div class="course-price">$319 <span class="old">$499</span></div>
+              <a href="#" class="btn btn-primary btn-sm">View Course</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-results" id="noResults">No courses match your search. Try a different keyword or filter.</div>
+    </div>
+  </section>
+
+  <!-- LEARNING PATH -->
+  <section class="learning-path">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Choose Your <span class="text-gradient">Learning Path</span></h2>
+        <p class="section-subtitle">Structured roadmaps to take you from novice to expert</p>
+      </div>
+      <div class="path-grid stagger">
+        <div class="path-card">
+          <div class="path-icon">🌱</div>
+          <h3>Beginner Path</h3>
+          <div class="path-duration">3-4 months</div>
+          <p>Build your foundation with the fundamentals of programming, web basics and problem solving.</p>
+        </div>
+        <div class="path-card">
+          <div class="path-icon">🔥</div>
+          <h3>Professional Path</h3>
+          <div class="path-duration">6-8 months</div>
+          <p>Go deeper with full stack development, frameworks and real-world industry projects.</p>
+        </div>
+        <div class="path-card">
+          <div class="path-icon">🚀</div>
+          <h3>Expert Path</h3>
+          <div class="path-duration">12 months</div>
+          <p>Master advanced specializations, system design and become job-ready for top companies.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner reveal-scale">
+        <h2>Can't Decide Which Course?</h2>
+        <p>Get a free consultation with our career advisors</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email address" aria-label="Email address" required />
+          <button type="submit" class="btn btn-orange">Get Started Free</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">&lt;<span class="bracket">CodeTime</span>/&gt;</div>
+          <p class="footer-about">Empowering the next generation of tech leaders with practical, industry-focused IT education since 2018.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Top Courses</h4>
+          <ul>
+            <li><a href="courses.html">Web Development</a></li>
+            <li><a href="courses.html">Data Science</a></li>
+            <li><a href="courses.html">Cybersecurity</a></li>
+            <li><a href="courses.html">Mobile Development</a></li>
+            <li><a href="courses.html">UI/UX Design</a></li>
+            <li><a href="courses.html">Cloud Computing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li>📍 123 Tech Street, Silicon Valley</li>
+            <li>📞 +1 (555) 123-4567</li>
+            <li>✉️ info@codetimeacademy.com</li>
+            <li>🕐 Mon-Sat: 9AM - 6PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright © 2024 CodeTime IT Academy. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

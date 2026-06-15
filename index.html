@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeTime IT Academy | Code Your Future, Shape Your Career</title>
+  <meta name="description" content="CodeTime IT Academy - Learn cutting-edge tech skills with industry experts. Web Development, Data Science, Cybersecurity, Mobile Apps and more. Join 10,000+ students." />
+  <meta name="keywords" content="IT academy, coding bootcamp, web development, data science, cybersecurity, online courses" />
+  <meta name="author" content="CodeTime IT Academy" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CodeTime IT Academy" />
+  <meta property="og:description" content="Code Your Future, Shape Your Career. Learn cutting-edge technology skills with industry experts." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="images/og-image.png" />
+
+  <!-- Favicon (code icon) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&lt;/&gt;</text></svg>" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- ============ LOADING SCREEN ============ -->
+  <div class="loader" id="loader">
+    <div class="loader-logo">&lt;<span class="bracket">CodeTime</span>/&gt;</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">&lt;<span class="bracket">CodeTime</span>/&gt;</a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="courses.html" class="nav-link">Courses</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-orange nav-cta">Enroll Now</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="hero">
+    <div id="particles"></div>
+    <div class="container">
+      <div class="hero-content reveal-left">
+        <span class="hero-badge">🚀 #1 IT Academy</span>
+        <h1 class="hero-title">Learn To Code,<br /><span class="text-gradient">Build Your Future</span></h1>
+        <div class="hero-typing" data-typing='["Web Development","Data Science","Cybersecurity","Mobile Apps","UI/UX Design"]'>
+          <span class="typed-text"></span><span class="cursor">&nbsp;</span>
+        </div>
+        <p class="hero-desc">Join 10,000+ students learning cutting-edge technology skills with industry experts.</p>
+        <div class="hero-buttons">
+          <a href="courses.html" class="btn btn-primary">Start Learning</a>
+          <a href="#" class="btn btn-outline">▶ Watch Demo</a>
+        </div>
+        <div class="hero-students">👥 <strong>10,000+</strong>&nbsp;Students Enrolled</div>
+      </div>
+
+      <div class="hero-code reveal-right">
+        <div class="code-card">
+          <div class="code-card-header">
+            <span class="code-dot red"></span>
+            <span class="code-dot yellow"></span>
+            <span class="code-dot green"></span>
+            <span class="code-card-title">future.py</span>
+          </div>
+          <div class="code-card-body" data-code-typing></div>
+        </div>
+        <span class="floating-badge fb-html">HTML</span>
+        <span class="floating-badge fb-css">CSS</span>
+        <span class="floating-badge fb-js">JS</span>
+        <span class="floating-badge fb-python">Python</span>
+        <span class="floating-badge fb-react">React</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats-grid stagger">
+        <div class="stat-card">
+          <div class="stat-icon">🎓</div>
+          <div class="stat-number" data-count="10000" data-suffix="+">0</div>
+          <div class="stat-label">Students Graduated</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">📚</div>
+          <div class="stat-number" data-count="50" data-suffix="+">0</div>
+          <div class="stat-label">Courses Available</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">👨‍🏫</div>
+          <div class="stat-number" data-count="100" data-suffix="+">0</div>
+          <div class="stat-label">Expert Instructors</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon">🏆</div>
+          <div class="stat-number" data-count="95" data-suffix="%">0</div>
+          <div class="stat-label">Job Placement Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED COURSES ============ -->
+  <section class="featured-courses">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Popular <span class="text-gradient">Courses</span></h2>
+        <p class="section-subtitle">Start your journey with our top-rated courses</p>
+      </div>
+
+      <div class="courses-grid stagger">
+        <!-- Card 1 -->
+        <article class="course-card">
+          <div class="course-thumb thumb-blue">💻
+            <span class="course-badge badge-orange">Bestseller</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Full Stack Web Development</h3>
+            <p class="course-desc">Master HTML, CSS, JavaScript, React, Node.js and MongoDB.</p>
+            <div class="course-meta">
+              <span>⏱ 6 Months</span>
+              <span>👥 2,400 students</span>
+              <span>📊 Beginner to Advanced</span>
+            </div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.9</strong></div>
+            <div class="course-footer">
+              <div class="course-price">$299 <span class="old">$499</span></div>
+              <a href="courses.html" class="btn btn-primary btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="course-card">
+          <div class="course-thumb thumb-purple">🤖
+            <span class="course-badge badge-red">Hot 🔥</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Data Science &amp; Machine Learning</h3>
+            <p class="course-desc">Python, Pandas, TensorFlow, Deep Learning and AI.</p>
+            <div class="course-meta">
+              <span>⏱ 8 Months</span>
+              <span>👥 1,800 students</span>
+              <span>📊 Intermediate</span>
+            </div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.8</strong></div>
+            <div class="course-footer">
+              <div class="course-price">$349</div>
+              <a href="courses.html" class="btn btn-primary btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="course-card">
+          <div class="course-thumb thumb-green">🛡️
+            <span class="course-badge badge-cyan">New</span>
+            <button class="wishlist" aria-label="Add to wishlist">♡</button>
+          </div>
+          <div class="course-body">
+            <h3 class="course-title">Ethical Hacking &amp; Cybersecurity</h3>
+            <p class="course-desc">Network Security, Penetration Testing, and Ethical Hacking.</p>
+            <div class="course-meta">
+              <span>⏱ 4 Months</span>
+              <span>👥 950 students</span>
+              <span>📊 Intermediate</span>
+            </div>
+            <div class="course-rating"><span class="stars">★★★★★</span> <strong>4.7</strong></div>
+            <div class="course-footer">
+              <div class="course-price">$249</div>
+              <a href="courses.html" class="btn btn-primary btn-sm">Enroll Now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="courses-cta reveal">
+        <a href="courses.html" class="btn btn-outline">View All Courses →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">Why <span class="text-gradient">CodeTime Academy?</span></h2>
+        <p class="section-subtitle">Everything you need to succeed in your tech career</p>
+      </div>
+      <div class="features-grid stagger">
+        <div class="feature-card">
+          <div class="feature-icon">🎯</div>
+          <h3>Expert Instructors</h3>
+          <p>Industry professionals with 10+ years of real-world experience.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💼</div>
+          <h3>Job Guarantee</h3>
+          <p>95% placement rate guaranteed with our dedicated career team.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🕐</div>
+          <h3>Flexible Schedule</h3>
+          <p>Learn at your own pace, anytime and anywhere you want.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏆</div>
+          <h3>Certificates</h3>
+          <p>Earn industry-recognized certificates upon course completion.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💬</div>
+          <h3>24/7 Support</h3>
+          <p>Round the clock student support whenever you need help.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🌐</div>
+          <h3>Live Projects</h3>
+          <p>Work on real industry projects to build a strong portfolio.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <h2 class="section-title">What Our <span class="text-gradient">Students Say</span></h2>
+        <p class="section-subtitle">Real stories from our successful graduates</p>
+      </div>
+      <div class="testimonial-slider reveal-scale">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="testimonial-avatar">JD</div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"CodeTime completely changed my career. The hands-on projects and mentorship helped me land my dream job within 3 months of graduating!"</p>
+            <div class="testimonial-name">James Doe</div>
+            <div class="testimonial-course">Full Stack Web Development</div>
+            <div class="testimonial-company">Software Engineer @ Google</div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-avatar">MK</div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The Data Science course was incredibly thorough. Instructors are top-notch and always available. Highly recommend to anyone serious about AI."</p>
+            <div class="testimonial-name">Maria Kim</div>
+            <div class="testimonial-course">Data Science &amp; Machine Learning</div>
+            <div class="testimonial-company">Data Scientist @ Microsoft</div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-avatar">AR</div>
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"From zero coding knowledge to a cybersecurity analyst role. The structured curriculum and live projects made all the difference."</p>
+            <div class="testimonial-name">Ahmed Raza</div>
+            <div class="testimonial-course">Ethical Hacking &amp; Cybersecurity</div>
+            <div class="testimonial-company">Security Analyst @ Amazon</div>
+          </div>
+        </div>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER / CTA ============ -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner reveal-scale">
+        <h2>Ready to Start Your Coding Journey?</h2>
+        <p>Join 10,000+ students already learning with CodeTime</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email address" aria-label="Email address" required />
+          <button type="submit" class="btn btn-orange">Get Started Free</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">&lt;<span class="bracket">CodeTime</span>/&gt;</div>
+          <p class="footer-about">Empowering the next generation of tech leaders with practical, industry-focused IT education since 2018.</p>
+          <div class="social-icons">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Top Courses</h4>
+          <ul>
+            <li><a href="courses.html">Web Development</a></li>
+            <li><a href="courses.html">Data Science</a></li>
+            <li><a href="courses.html">Cybersecurity</a></li>
+            <li><a href="courses.html">Mobile Development</a></li>
+            <li><a href="courses.html">UI/UX Design</a></li>
+            <li><a href="courses.html">Cloud Computing</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
+            <li>📍 123 Tech Street, Silicon Valley</li>
+            <li>📞 +1 (555) 123-4567</li>
+            <li>✉️ info@codetimeacademy.com</li>
+            <li>🕐 Mon-Sat: 9AM - 6PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright © 2024 CodeTime IT Academy. All rights reserved.</p>
+        <p><a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Scripts -->
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
